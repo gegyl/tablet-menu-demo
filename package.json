@@ -1,0 +1,12 @@
+{
+  "name": "tablet-menu-demo",
+  "version": "1.0.0",
+  "description": "Bilingual tablet ordering menu for restaurants, with a simulated POS sync. No build step, no dependencies.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
